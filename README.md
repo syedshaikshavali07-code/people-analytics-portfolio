@@ -49,6 +49,10 @@ jupyter notebook                                               # open any .ipynb
 
 The notebooks also run in [Google Colab](https://colab.research.google.com): upload the notebook and the CSV, then change the file path.
 
+## Learning log
+
+I'm following a structured 24-week learning plan. My weekly notes and progress are in [`learning-log/`](learning-log/).
+
 ## Coming next
 
 - Power BI dashboard for headcount and attrition
