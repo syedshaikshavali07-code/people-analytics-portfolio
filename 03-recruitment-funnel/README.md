@@ -1,5 +1,7 @@
 # 03 · Recruitment Funnel Analysis (Python)
 
+> 📘 **New here?** Read the step-by-step guide: [How this project was made](HOW_IT_WAS_MADE.md)
+
 **Business question:** Where do we lose candidates, how long does hiring take, and which sourcing channels give the best hires for the money?
 
 **Tools:** Python · pandas · matplotlib

@@ -1,5 +1,7 @@
 # 02 · Employee Attrition Analysis & Early-Attrition Risk Model (Python)
 
+> 📘 **New here?** Read the step-by-step guide: [How this project was made](HOW_IT_WAS_MADE.md)
+
 **Business question:** Why do people leave in their first two years, and which current new joiners are most at risk?
 
 **Tools:** Python · pandas · matplotlib · scikit-learn (logistic regression)

@@ -1,5 +1,7 @@
 # 04 · Pay Equity Analysis: Gender Pay Gap (Python, statistics)
 
+> 📘 **New here?** Read the step-by-step guide: [How this project was made](HOW_IT_WAS_MADE.md)
+
 **Business question:** Are women and men paid fairly for comparable work? How much of any gap is explained by job level, department, experience and performance, and what would it cost to close the rest?
 
 **Tools:** Python · pandas · NumPy (regression) · SciPy (significance tests) · matplotlib

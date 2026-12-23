@@ -1,5 +1,7 @@
 # 01 · HR Headcount & Attrition Analysis (SQL)
 
+> 📘 **New here?** Read the step-by-step guide: [How this project was made](HOW_IT_WAS_MADE.md)
+
 **Business question:** What does our workforce look like, how fast are people leaving, and where is attrition concentrated?
 
 **Tools:** SQL (SQLite) · Python (pandas, matplotlib) to run the queries and draw charts
